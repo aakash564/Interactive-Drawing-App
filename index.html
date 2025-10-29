@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Interactive Drawing App</h1>
+
+        <div class="controls">
+            <label for="colorPicker">Color:</label>
+            <input type="color" id="colorPicker" value="#000000">
+
+            <label for="sizeSlider">Size:</label>
+            <input type="range" id="sizeSlider" min="1" max="50" value="10">
+            <span id="currentSize">10</span>px
+            
+            <button id="clearButton" class="action-button">Clear Canvas</button>
+        </div>
+
+        <canvas id="drawingCanvas"></canvas>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "nipplejs": "https://esm.sh/nipplejs"
+            }
+        }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
